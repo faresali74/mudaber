@@ -1,0 +1,1488 @@
+/* start globel rules */
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+  text-align: right;
+}
+
+html,
+body {
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  background-color: #f9fafb;
+}
+.card-dblue {
+  background-color: #372aac;
+}
+.card-red {
+  background-color: #c70036;
+}
+
+.bg-blue {
+  background-color: #eff6ff;
+  color: #1447e6;
+}
+
+.card-bgBlue {
+  background-color: #eff6ff;
+  border-left: 5px solid #2b7fff;
+  border-radius: 15px;
+  padding: 5px;
+}
+.card-bgGreen {
+  background-color: #f0fdf4;
+  border-left: 5px solid #00c951;
+  border-radius: 15px;
+  padding: 5px;
+}
+
+.main-btn {
+  border: 2px solid #2151e8;
+  border-radius: 10px;
+}
+
+.bg-green {
+  background-color: #dbfce7;
+  color: #016630;
+}
+
+.bg-yello {
+  background-color: #fef9c2;
+}
+
+.txt-gray {
+  color: #6a7282;
+}
+.txt-green {
+  color: #00c950;
+}
+
+.txt-brown {
+  background-color: #ffedd4;
+  color: #9f2d00;
+}
+
+.txt-orange {
+  color: #fe6900;
+}
+
+.txt-blue {
+  color: #155dfc;
+}
+
+.txt-red {
+  color: #fb2c36;
+}
+.icon-bablue {
+  background-color: #cefafe;
+  color: #0092b8;
+}
+.icon-blue {
+  background-color: #dbeafe;
+  color: #155dfc;
+}
+.icon-green {
+  background-color: #dbfce7;
+  color: #00a63e;
+}
+
+.icon-purbel {
+  background-color: #efe0fc;
+  color: #9810fa;
+}
+.icon-pink {
+  background-color: #fce7f3;
+  color: #e60076;
+}
+.icon-orange {
+  background-color: #fff0e6;
+  color: #f54a00;
+}
+.icon-yelloo {
+  background-color: #fef9c2;
+  color: #d08700;
+}
+
+.icon-red {
+  background-color: #ffe2e2;
+  color: #e7000b;
+}
+
+.card-border {
+  border: 0.2rem solid #ecedee;
+  border-radius: 1.25rem;
+}
+
+.cards-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #10183e;
+}
+
+/* :root{
+
+} */
+
+.container {
+  height: 400vh;
+  display: grid;
+  grid-auto-columns: 1fr;
+  grid-template-columns: repeat(21, 1fr);
+  grid-template-rows: repeat(2, 1fr) repeat(4, 2fr) repeat(5, 2fr);
+  margin-left: 25px;
+  gap: 20px 10px;
+  grid-template-areas:
+    "main-head main-head main-head main-head main-head main-head main-head main-head main-head main-head main-head main-head main-head main-head main-head main-head main-head main-head side-bar side-bar side-bar"
+    "outcome outcome outcome outcome outcome outcome income income income income income income blance blance blance blance blance blance side-bar side-bar side-bar"
+    "table table table table table table table table table table table table recent-active recent-active recent-active recent-active recent-active recent-active side-bar side-bar side-bar"
+    "table table table table table table table table table table table table recent-active recent-active recent-active recent-active recent-active recent-active side-bar side-bar side-bar"
+    "table table table table table table table table table table table table bills bills bills bills bills bills side-bar side-bar side-bar"
+    "table table table table table table table table table table table table bills bills bills bills bills bills side-bar side-bar side-bar"
+    "cards cards cards cards cards cards statistics statistics statistics statistics statistics statistics overvewi overvewi overvewi overvewi overvewi overvewi side-bar side-bar side-bar"
+    "cards cards cards cards cards cards statistics statistics statistics statistics statistics statistics overvewi overvewi overvewi overvewi overvewi overvewi side-bar side-bar side-bar"
+    "cards cards cards cards cards cards summery summery summery summery summery summery overvewi overvewi overvewi overvewi overvewi overvewi side-bar side-bar side-bar"
+    "cards cards cards cards cards cards summery summery summery summery summery summery overvewi overvewi overvewi overvewi overvewi overvewi side-bar side-bar side-bar"
+    ". . . . . . . . . . . . . . . . . . . . .";
+}
+
+/* side bar style */
+
+.side-bar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  grid-area: side-bar;
+  background-color: #fff;
+  padding: 1.25rem;
+  width: 14rem;
+  height: 100vh;
+  overflow-x: auto;
+}
+
+.side-bar::-webkit-scrollbar-thumb {
+  background: #aaa;
+  border-radius: 0.25rem;
+}
+
+.side-bar::-webkit-scrollbar {
+  display: block;
+  width: 8px;
+}
+
+.main-title {
+  display: flex;
+  flex-direction: row-reverse;
+  margin-bottom: 40px;
+}
+
+.main-title .icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(145deg, #3b82f6, #4f46e5);
+  color: #fff;
+  width: 70px;
+  height: 60px;
+  padding: 10px;
+  border-radius: 20px;
+  margin-left: 7px;
+}
+
+.main-title .title-txt h1 {
+  font-size: 1.9rem;
+  font-weight: 700;
+}
+
+.main-title .title-txt p {
+  font-size: 14px;
+  font-weight: 600;
+  width: 6rem;
+}
+
+.main-title .icon i {
+  color: #fff;
+  font-size: 20px;
+}
+
+.row {
+  display: flex;
+  flex-direction: row-reverse;
+  margin-bottom: 25px;
+  padding: 16px 8px;
+  transition: all 0.3s;
+}
+/* not is a pesudo class that aplay the hover over all elemnts expect the element in not..  */
+.row:not(.main-btn):hover {
+  background-color: #f9fafb;
+  border-radius: 10px;
+}
+
+.row a {
+  text-decoration: none;
+  width: 100%;
+  transition: all 0.3s;
+  margin-block: 5px;
+  margin-block: 10px;
+}
+
+.row i {
+  font-size: 20px;
+  padding: 5px 10px;
+  width: 40px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 10px;
+}
+
+.side-bar h4 {
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.transactions .row i {
+  margin-left: 10px;
+  border-radius: 10px;
+}
+
+/* end side bar style */
+
+/* start of main head section */
+.main-head {
+  grid-area: main-head;
+  background-color: #fbfcfe;
+  margin-right: 2.5rem;
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  box-shadow: 0 0.1rem 0.2rem rgba(0, 0, 0, 0.05);
+}
+
+.statues {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-block: 1rem;
+  margin-right: 1rem;
+  width: fit-content;
+  background-color: #f0fdf4;
+  padding: 0.75rem 2rem;
+  border-radius: 0.6rem;
+  font-size: 0.9rem;
+  height: 20px;
+}
+
+.statues::after {
+  content: "";
+  width: 0.6rem;
+  height: 0.6rem;
+  background-color: #00a63e;
+  position: absolute;
+  right: 0.5rem;
+  top: 0.5rem;
+  border-radius: 50%;
+}
+
+.main-head .profile {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  width: 30%;
+}
+
+.main-head .profile .search,
+.main-head .profile .notification {
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  margin-left: 0.6rem;
+  margin-block: 0.6rem;
+  background-color: #fff;
+  width: 12%;
+  height: 50%;
+  padding: 1rem 0.6rem;
+  border-radius: 0.5rem;
+  color: #364153;
+}
+
+.main-head .profile .notification::before {
+  content: "2";
+  width: 1.6rem;
+  height: 1.6rem;
+  text-align: center;
+  border-radius: 50%;
+  position: absolute;
+  top: -0.6rem;
+  right: -0.6rem;
+  background-color: #fb2c36;
+  color: #fff;
+  font-size: 0.8rem;
+  line-height: 1.6rem;
+}
+
+.main-head .card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 50%;
+  height: 4rem;
+  background-color: #fff;
+  padding: 0.6rem;
+  border-radius: 1rem;
+}
+
+.main-head img {
+  width: 3rem;
+  border-radius: 0.6rem;
+}
+
+.main-head .card h3,
+.main-head .card p {
+  margin-left: 1.5rem;
+  font-weight: 600;
+}
+
+.main-head .card h3 {
+  font-size: 0.9rem;
+}
+
+.main-head .card p {
+  font-size: 0.75rem;
+}
+/* end of main head section */
+
+/* start of balance section */
+
+.blance,
+.income,
+.outcome {
+  grid-area: blance;
+  background-color: #fff;
+  margin-right: 40px;
+  padding: 1.25rem;
+  direction: rtl;
+}
+
+.blance p,
+.income p,
+.outcome p {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.blance h2,
+.income h2,
+.outcome h2 {
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+.blance .card-foot,
+.income .card-foot,
+.outcome .card-foot {
+  display: flex;
+  flex-direction: row;
+}
+
+/* end of balance section */
+
+.income {
+  grid-area: income;
+}
+
+.outcome {
+  grid-area: outcome;
+}
+/* start of recent active */
+
+.recent-active {
+  grid-area: recent-active;
+  margin-right: 40px;
+  padding: 20px;
+}
+
+.recent-active .cards-title {
+  margin: 10px;
+}
+
+.active-card {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+}
+
+.recent-active h6 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #10183e;
+  margin-right: 10px;
+  margin-block: 10px;
+  width: 55%;
+}
+.recent-active .active-card .icon {
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+.active-card .icon i {
+  width: 35px;
+  height: 40px;
+  padding: 10px 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.recent-active .active-card .icon .txt-blue,
+.recent-active .active-card .icon .txt-green {
+  font-size: 14px;
+  font-weight: 700;
+  margin-block: 13px;
+  margin-right: 50px;
+}
+
+.creat,
+.foot {
+  margin-right: 3rem;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6a7282;
+}
+
+.last-card {
+  position: relative;
+  margin-bottom: 30px;
+}
+.last-card::after {
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #f3f4f6;
+}
+.creat {
+  margin-bottom: 20px;
+}
+.recent-active a {
+  display: flex;
+  justify-content: center;
+  text-decoration: none;
+  color: #144ce7;
+  font-size: 14px;
+  font-weight: 500;
+}
+/* end of recent active */
+/* start of bills */
+.bills {
+  grid-area: bills;
+  margin-right: 40px;
+  padding: 20px;
+}
+
+.head {
+  direction: rtl;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.head a {
+  text-decoration: none;
+  color: #6a72a2;
+  transition: all 0.3s;
+}
+
+.head a:hover {
+  color: #000;
+}
+
+.bills .title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  direction: rtl;
+}
+
+.bills .title h4 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.bills .title p {
+  font-size: 14px;
+  font-weight: 600;
+  color: #6a798e;
+  margin-bottom: 10px;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+  flex-direction: row-reverse;
+}
+
+.card-container .card {
+  background: #f9fafb;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  padding: 5px;
+  width: 150px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 0.2rem solid #ecedee;
+}
+
+.card i,
+.icon-txt i,
+.wthicon i {
+  width: 35px;
+  height: 35px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+/* end of bills */
+/* start of table */
+
+.table {
+  grid-area: table;
+  padding: 20px;
+  direction: rtl;
+  overflow: hidden;
+  max-width: 100%;
+}
+.table-wrapper {
+  overflow-x: auto;
+  white-space: nowrap;
+  width: 100%;
+  scrollbar-width: thin;
+}
+.table-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+.table-wrapper::-webkit-scrollbar-thumb {
+  background-color: #aaa;
+  border-radius: 4px;
+}
+table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  display: block;
+  white-space: nowrap;
+}
+
+tr {
+  border-bottom: 1px solid #ddd;
+}
+
+tr:last-child {
+  border-bottom: none;
+}
+
+td,
+th {
+  padding: 12px 20px;
+  text-align: right;
+  vertical-align: middle;
+}
+
+table .cell-content {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 8px;
+}
+
+.cell-content i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 40px;
+  padding: 10px 20px;
+  border-radius: 50%;
+}
+.classify {
+  width: fit-content;
+  height: 26px;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.table img {
+  width: 50px;
+  border-radius: 50%;
+  margin-left: 10px;
+}
+/* end of table */
+/* start of overvewi card */
+.overvewi {
+  grid-area: overvewi;
+  margin-right: 40px;
+  padding: 20px;
+  direction: rtl;
+}
+
+.overvewi .over-card,
+.overvewi .category-card {
+  width: 100%;
+  padding: 10px 10px 30px 10px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  border: 2px solid #eee;
+}
+
+.overvewi .main-card {
+  background-color: #eff4ff;
+  border: 2px solid #dbeafe;
+  margin-bottom: 20px;
+}
+
+.over-card h6 {
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.over-card .price {
+  color: #1c398e;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.over-card .charge {
+  display: flex;
+  width: 100%;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+.charge p {
+  width: 100%;
+  text-align: end;
+}
+
+.charge .char-p {
+  margin-left: 25px;
+}
+.over-card .card-footer {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  position: relative;
+  font-size: 12px;
+  font-weight: 600;
+}
+.card-footer::after {
+  content: "";
+  position: absolute;
+  width: 83%;
+  height: 8px;
+  background-color: #4872ff;
+  top: 30px;
+  left: 6px;
+  border-radius: 5px;
+  border-left: 40px solid #eee;
+}
+
+.category-card {
+  background-color: #fcfcfd;
+  transition: all 0.3s;
+}
+
+.category-card:hover {
+  background-color: #f5f6f8;
+  transform: translatey(-2px);
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px;
+}
+
+.category-card .categ-txt {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  position: relative;
+}
+.categ-txt::after {
+  content: "";
+  position: absolute;
+  width: 54%;
+  height: 8px;
+  background-color: #ff6900;
+  top: 56px;
+  left: 6px;
+  border-radius: 5px;
+  border-left: 132px solid #eee;
+}
+.category-card .icon-txt {
+  display: flex;
+  width: 60%;
+  flex-direction: row;
+}
+
+.icon-txt i {
+  margin-left: 10px;
+}
+.icon-txt .txtOFicon {
+  display: flex;
+  flex-direction: column;
+}
+
+.price-txt .bg-green,
+.price-txt .icon-red {
+  padding: 0px 6px;
+  border-radius: 10px;
+}
+.rde-card {
+  position: relative;
+}
+.red-card::after {
+  content: "";
+  position: absolute;
+  width: 98%;
+  height: 8px;
+  background-color: #f00;
+  top: 56px;
+  left: 6px;
+  border-radius: 5px;
+  border-left: none;
+}
+
+.card-pink {
+  position: relative;
+}
+
+.card-pink::after {
+  content: "";
+  position: absolute;
+  width: 77%;
+  height: 8px;
+  background-color: #f6339a;
+  top: 56px;
+  left: 6px;
+  border-radius: 5px;
+  border-left: 63px solid #eee;
+}
+
+.green-card {
+  position: relative;
+}
+
+.green-card::after {
+  content: "";
+  position: absolute;
+  width: 85%;
+  height: 8px;
+  background-color: #00c951;
+  top: 56px;
+  left: 6px;
+  border-radius: 5px;
+  border-left: 36px solid #eee;
+}
+
+/* end of overvewi card */
+
+.statistics {
+  grid-area: statistics;
+  padding: 20px;
+  direction: rtl;
+}
+
+.statistics .in-out {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.in-out p {
+  margin-left: 35px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+.in {
+  position: relative;
+}
+.in-out .in::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 34px;
+  background: #10b981;
+  height: 14px;
+  width: 13px;
+  border-radius: 4px;
+}
+
+.out {
+  position: relative;
+}
+
+.in-out .out::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 56px;
+  background-color: #ef4444;
+  height: 14px;
+  width: 13px;
+  border-radius: 4px;
+}
+
+.statistics .weeks {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-end;
+  height: 65%;
+}
+
+.weeks .week {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+  position: relative;
+}
+
+.weeks .week::before {
+  content: "";
+  position: absolute;
+  top: -67px;
+  left: 6px;
+  background-color: #ef4444;
+  height: 62px;
+  width: 17px;
+  border-radius: 4px 4px 0px 0px;
+}
+.weeks .week::after {
+  content: "";
+  position: absolute;
+  top: -130px;
+  left: 31px;
+  background-color: #10b981;
+  height: 125px;
+  width: 17px;
+  border-radius: 4px 4px 0px 0px;
+}
+
+/* start of cards section*/
+.cards {
+  grid-area: cards;
+  padding: 10px;
+}
+
+.cards .cards-container {
+  position: relative;
+  height: 14rem;
+  width: 23.4rem;
+  z-index: 100;
+  transition: 0.6s;
+  transform-style: preserve-3d;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+}
+.cards .cards-container:hover {
+  transform: rotateY(180deg);
+}
+.cards .cards-container .card {
+  position: absolute;
+  width: 90%;
+  padding: 28px;
+  border-radius: 10px;
+  backdrop-filter: blur(25px);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backface-visibility: hidden;
+  transform-style: preserve-3d;
+  margin-top: 20px;
+}
+.front-face {
+  backface-visibility: hidden;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.type {
+  padding: 5px 12px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.type i {
+  font-size: 25px;
+  color: #fff;
+}
+
+.card-type {
+  position: relative;
+  top: -22px;
+  left: -138px;
+  color: rgb(255, 255, 255);
+  backdrop-filter: blur(4px);
+  border-radius: 15px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background-color: rgba(255, 255, 255, 0.14);
+  padding: 6px 10px;
+}
+
+.chip {
+  width: 40px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 10px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+}
+
+.number {
+  font-size: 20px;
+  letter-spacing: 3px;
+  text-align: right;
+  color: #fff;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  font-size: 14px;
+}
+
+.bottom small {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.bottom p {
+  margin: 5px 0 0;
+  font-size: 16px;
+  color: #fff;
+}
+.card.back-face {
+  border: none;
+  padding: 15px 25px 25px 25px;
+  transform: rotateY(180deg);
+  backface-visibility: hidden;
+  background-color: #0c1321;
+}
+.magnet {
+  background-image: linear-gradient(90deg, #000, #fff);
+  height: 40px;
+  border-radius: 5px;
+}
+
+.signature-box {
+  background: transparent;
+}
+
+.signature {
+  background: linear-gradient(90deg, #dcdcdc, #f8f8f8);
+  color: #999;
+  height: 35px;
+  border-radius: 4px;
+  font-size: 12px;
+  padding: 3px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.card-part {
+  background: rgba(255, 255, 255, 0.6);
+  color: #333;
+  width: 100%;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: left;
+}
+
+.cvv-section p {
+  display: block;
+  color: #fff;
+  margin-bottom: 5px;
+  font-size: 13px;
+  text-align: left;
+}
+
+.cvv {
+  background: #fff;
+  color: #000;
+  padding: 8px 12px;
+  width: 70px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 16px;
+}
+/* end of cards section*/
+.summery {
+  grid-area: summery;
+  padding: 20px;
+  direction: rtl;
+}
+
+.summery .acount-card {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #F9FAFB;
+  border: 2px solid #f3f4f6;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.summery .wthicon {
+  width: 66%;
+  display: flex;
+}
+
+.wthicon i {
+  margin-left: 10px;
+}
+
+.account-txt h5 {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.account-txt p {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6a7282;
+}
+
+.amount p {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+@media (max-width: 1280px) {
+  .xl-100 {
+    width: 100%;
+  }
+  .xl-50 {
+    width: 50%;
+  }
+  .xl-30 {
+    width: 33.333%;
+  }
+  .xl-25 {
+    width: 25%;
+  }
+  .xl-16 {
+    width: 16.666%;
+  }
+  .container {
+    display: grid;
+    height: 450vh;
+    grid-auto-columns: 1fr;
+    grid-template-columns: repeat(13, 1fr);
+    grid-template-rows: repeat(29, 1fr);
+    gap: 10px 5px;
+    grid-template-areas:
+      "main-head main-head main-head main-head main-head main-head main-head main-head main-head main-head main-head main-head side-bar"
+      "main-head main-head main-head main-head main-head main-head main-head main-head main-head main-head main-head main-head side-bar"
+      "outcome outcome outcome outcome income income income income blance blance blance blance side-bar"
+      "outcome outcome outcome outcome income income income income blance blance blance blance side-bar"
+      "statistics statistics statistics statistics statistics statistics recent-active recent-active recent-active recent-active recent-active recent-active side-bar"
+      "statistics statistics statistics statistics statistics statistics recent-active recent-active recent-active recent-active recent-active recent-active side-bar"
+      "statistics statistics statistics statistics statistics statistics recent-active recent-active recent-active recent-active recent-active recent-active side-bar"
+      "statistics statistics statistics statistics statistics statistics recent-active recent-active recent-active recent-active recent-active recent-active side-bar"
+      "table table table table table table table table table table table table side-bar"
+      "table table table table table table table table table table table table side-bar"
+      "table table table table table table table table table table table table side-bar"
+      "table table table table table table table table table table table table side-bar"
+      "table table table table table table table table table table table table side-bar"
+      "table table table table table table table table table table table table side-bar"
+      "table table table table table table table table table table table table side-bar"
+      "table table table table table table table table table table table table side-bar"
+      "summery summery summery summery summery summery bills bills bills bills bills bills side-bar"
+      "summery summery summery summery summery summery bills bills bills bills bills bills side-bar"
+      "summery summery summery summery summery summery bills bills bills bills bills bills side-bar"
+      "summery summery summery summery summery summery bills bills bills bills bills bills side-bar"
+      "cards cards cards cards cards cards overvewi overvewi overvewi overvewi overvewi overvewi side-bar"
+      "cards cards cards cards cards cards overvewi overvewi overvewi overvewi overvewi overvewi side-bar"
+      "cards cards cards cards cards cards overvewi overvewi overvewi overvewi overvewi overvewi side-bar"
+      "cards cards cards cards cards cards overvewi overvewi overvewi overvewi overvewi overvewi side-bar"
+      "cards cards cards cards cards cards overvewi overvewi overvewi overvewi overvewi overvewi side-bar"
+      "cards cards cards cards cards cards overvewi overvewi overvewi overvewi overvewi overvewi side-bar"
+      "cards cards cards cards cards cards overvewi overvewi overvewi overvewi overvewi overvewi side-bar"
+      "cards cards cards cards cards cards overvewi overvewi overvewi overvewi overvewi overvewi side-bar"
+      ". . . . . . . . . . . . .";
+  }
+
+  /* start of side bar */
+  .side-bar {
+    padding: 5px;
+    width: 75px;
+  }
+  .main-title .title-txt h1,
+  .main-title .title-txt p,
+  .row a,
+  .side-bar h4 {
+    display: none;
+  }
+
+  /* end of side bar */
+  .main-head,
+  .blance,
+  .recent-active,
+  .table,
+  .bills,
+  .overvewi {
+    margin-right: 0;
+  }
+  /* start of main head */
+  .main-head {
+    padding: 0.3rem;
+    margin-right: 0;
+  }
+  .main-head .main-title {
+    margin-bottom: 0;
+  }
+  .main-head .main-title .icon {
+    width: 30px;
+    height: 40px;
+  }
+
+  .main-head .main-title .title-txt h1,
+  .main-head .main-title .title-txt p {
+    display: flex;
+  }
+  .main-head .profile {
+    width: 60%;
+  }
+
+  /* end of main head */
+
+  /* three cards */
+  .blance,
+  .income,
+  .outcome {
+    padding: 1rem;
+    margin: 0;
+  }
+
+  .blance h2,
+  .income h2,
+  .outcome h2 {
+    font-size: 2rem;
+  }
+
+  /* start of bills */
+  .bills .title h4 {
+    font-size: 25px;
+  }
+  .bills .title p {
+    font-size: 12px;
+  }
+  .card-container {
+    gap: 3px;
+  }
+
+  .card-container .card {
+    padding: 5px;
+    width: 150px;
+  }
+  /* end of bills */
+
+  .cards .cards-container {
+    width: 19.4rem;
+  }
+
+  .cards .cards-container .card {
+    width: 300px;
+  }
+
+  .card-type {
+    left: -118px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .lg-100 {
+    width: 100%;
+  }
+  .lg-50 {
+    width: 50%;
+  }
+  .lg-30 {
+    width: 33.333%;
+  }
+  .lg-25 {
+    width: 25%;
+  }
+  .lg-16 {
+    width: 16.666%;
+  }
+  .blance,
+  .recent-active,
+  .table,
+  .bills,
+  .overvewi {
+    margin-right: 0;
+  }
+  .side-bar {
+    display: none;
+  }
+
+  /* start of main head */
+  .main-head {
+    padding: 10px;
+    text-align: right;
+    height: 100px;
+  }
+
+  .main-head .main-title .icon {
+    width: 30px;
+    height: 40px;
+    margin: 0;
+  }
+
+  .main-head .profile {
+    width: 90%;
+  }
+
+  .main-head .card {
+    width: 70%;
+  }
+
+  .card-container .card {
+    padding: 5px;
+    width: 135px;
+  }
+  .categ-txt::after {
+    top: 83px;
+  }
+
+  .cards .cards-container {
+    width: 17.4rem;
+  }
+
+  .cards .cards-container .card {
+    width: 272px;
+  }
+
+  .card-type {
+    left: -118px;
+  }
+}
+
+@media (max-width: 766px) {
+  .md-100 {
+    width: 100%;
+  }
+  .md-50 {
+    width: 50%;
+  }
+  .md-30 {
+    width: 33.333%;
+  }
+  .md-25 {
+    width: 25%;
+  }
+  .md-16 {
+    width: 16.666%;
+  }
+  .main-head,
+  .blance,
+  .recent-active,
+  .table,
+  .bills,
+  .overvewi {
+    margin-right: 0;
+  }
+  .side-bar {
+    display: none;
+  }
+
+  /* start of main head */
+  .main-head {
+    padding: 10px;
+    text-align: right;
+    height: 100px;
+  }
+
+  .main-head .main-title .icon {
+    width: 30px;
+    height: 40px;
+    margin: 0;
+  }
+
+  .main-head .profile {
+    width: 90%;
+  }
+
+  .main-head .card {
+    width: 70%;
+  }
+
+  .card-container .card {
+    padding: 2px;
+    width: 120px;
+  }
+}
+
+@media (max-width: 640px) {
+  .s-100 {
+    width: 100%;
+  }
+  .s-50 {
+    width: 50%;
+  }
+  .s-30 {
+    width: 33.333%;
+  }
+  .s-25 {
+    width: 25%;
+  }
+  .s-16 {
+    width: 16.666%;
+  }
+  .container {
+    width: 95%;
+    margin: 0 auto;
+    height: 700vh;
+    display: grid;
+    grid-auto-columns: 1fr;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(24, 1fr);
+    gap: 10px;
+    grid-template-areas:
+      "main-head"
+      "blance"
+      "income"
+      "outcome"
+      "recent-active"
+      "recent-active" "table"
+      "table"
+      "table"
+      "table"
+      "bills"
+      "bills"
+      "overvewi"
+      "overvewi"
+      "overvewi"
+      "overvewi"
+      "statistics"
+      "statistics" "summery"
+      "summery"
+      "cards"
+      "cards"
+      "cards"
+      "cards";
+    overflow-x: hidden;
+  }
+  .main-head,
+  .blance,
+  .recent-active,
+  .table,
+  .bills,
+  .overvewi {
+    margin-right: 0;
+    padding: 10px;
+  }
+  .side-bar {
+    display: none;
+  }
+
+  /* start of main head */
+  .main-head {
+    padding: 10px;
+    text-align: right;
+    height: 200px;
+    flex-direction: column;
+  }
+
+  .main-head .main-title .icon {
+    width: 30px;
+    height: 40px;
+    margin: 0;
+  }
+
+  .main-head .profile {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .main-head .card {
+    width: 17%;
+  }
+  .main-head .card h3,
+  .main-head .card p {
+    margin: 0;
+    display: none;
+  }
+
+  .last-card {
+    margin-bottom: 17px;
+  }
+  /* end of main head */
+
+  .card-container .card {
+    padding: 5px;
+    width: 170px;
+  }
+  .table {
+    padding: 10px;
+    overflow: hidden;
+  }
+  .table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+  }
+  table {
+    min-width: 600px;
+  }
+  .categ-txt::after {
+    top: 58px;
+  }
+
+  .cards .cards-container {
+    width: 100%;
+  }
+
+  .cards .cards-container .card {
+    width: 86%;
+  }
+
+  .card-type {
+    left: -175px;
+  }
+}
